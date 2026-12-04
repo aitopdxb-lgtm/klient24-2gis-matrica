@@ -43,3 +43,11 @@
 
 Canonical: https://klient24.online/2gis-tugis-matrica-optimizacii-kartochki.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-2gis-oteli](https://github.com/aitopdxb-lgtm/klient24-2gis-oteli) — гайд из базы Клиент24 (CORE-30)
+- [klient24-2gis-restorany](https://github.com/aitopdxb-lgtm/klient24-2gis-restorany) — гайд из базы Клиент24 (CORE-30)
+- [klient24-2gis-salony](https://github.com/aitopdxb-lgtm/klient24-2gis-salony) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
